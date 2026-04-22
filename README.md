@@ -180,4 +180,4 @@ Contributions welcome! Please open an issue or PR.
 
 ## Author
 
-Your Name — [@yourhandle](https://twitter.com/yourhandle)
+Your Name — [@Rahima]([https://twitter.com/yourhandle](https://github.com/rahima-mokeddem))
